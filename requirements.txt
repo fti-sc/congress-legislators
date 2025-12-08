@@ -1,0 +1,3 @@
+# Core dependencies for generating the Twitter term Excel export.
+pyyaml>=6.0
+openpyxl>=3.1
